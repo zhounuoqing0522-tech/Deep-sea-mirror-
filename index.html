@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>实时股价评估工具</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <div class="logo">Deep Sea Mirror</div>
+        <a class="btn ghost" href="#contact">预约试用</a>
+      </nav>
+      <div class="metals-strip" id="metals">
+        <div class="metals-grid">
+          <article class="metal-card" data-metal="gold">
+            <h3>伦敦金 · XAU</h3>
+            <p class="metal-price" data-field="price">--</p>
+            <p class="metal-change" data-field="change">价格更新中</p>
+            <p class="metal-updated" data-field="updated">--</p>
+          </article>
+          <article class="metal-card" data-metal="silver">
+            <h3>伦敦银 · XAG</h3>
+            <p class="metal-price" data-field="price">--</p>
+            <p class="metal-change" data-field="change">价格更新中</p>
+            <p class="metal-updated" data-field="updated">--</p>
+          </article>
+          <article class="metal-card" data-metal="copper">
+            <h3>伦敦铜 · HG</h3>
+            <p class="metal-price" data-field="price">--</p>
+            <p class="metal-change" data-field="change">价格更新中</p>
+            <p class="metal-updated" data-field="updated">--</p>
+          </article>
+        </div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow">Real-time Stock Intelligence</p>
+        <h1>毫秒级股价评估，助力量化与投研决策</h1>
+        <p class="subtitle">
+          覆盖沪深与美股核心蓝筹，提供行情评估的一体化服务。
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#features">探索能力</a>
+          <a class="btn secondary" href="prd.md">查看完整 PRD</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="features" class="section">
+        <div class="section-header">
+          <p class="eyebrow">核心能力</p>
+          <h2>行情接入 · 模型评估 · 风险洞察</h2>
+          <p>
+            从 Level-1 行情、VWAP 公允价，到资金流与盘口失衡信号，全面支持自研策略的实时需要。
+          </p>
+        </div>
+        <div class="grid three">
+          <article class="card">
+            <h3>实时行情接入</h3>
+            <p>
+              支持沪深、纳斯达克等主流交易所 Level-1 数据，延迟全链路监控，并预留 Level-2 升级能力。
+            </p>
+            <ul>
+              <li>Kafka + Flink 低延迟处理</li>
+              <li>毫秒时间戳对齐校验</li>
+              <li>数据质量自动巡检</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>评估模型引擎</h3>
+            <p>
+              内置 VWAP、公允价区间、相对强弱与波动率模型，支持热插拔与回归测试，保障策略一致性。
+            </p>
+            <ul>
+              <li>Python + Rust 双栈运行时</li>
+              <li>模型版本化与灰度发布</li>
+              <li>组合级调仓建议</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>风险与告警</h3>
+            <p>
+              资金流、盘口失衡、关键价位触发多通道告警，支持邮件、短信与 Webhook 接入 OMS/EMS。
+            </p>
+            <ul>
+              <li>误报率 &lt; 5%</li>
+              <li>SLA 99.9% 高可用架构</li>
+              <li>细粒度鉴权 + 速率限制</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section highlight">
+        <div class="section-header">
+          <p class="eyebrow">典型用户</p>
+          <h2>为量化、高频、投研团队量身设计</h2>
+        </div>
+        <div class="grid three">
+          <article class="persona">
+            <h3>高频 / 量化交易员</h3>
+            <p>需要低延迟行情与可嵌入策略的 API。</p>
+            <span>成果：策略收益提效 8%+</span>
+          </article>
+          <article class="persona">
+            <h3>投研分析师</h3>
+            <p>盘中动态估值、事件驱动提醒，辅助组合再平衡。</p>
+            <span>成果：事件响应缩短至 1 秒</span>
+          </article>
+          <article class="persona">
+            <h3>财富顾问 & 自营</h3>
+            <p>多账户风险敞口监控与调仓建议，服务 HNWI。</p>
+            <span>成果：组合风险敞口偏离下降 35%</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <p class="eyebrow">里程碑</p>
+          <h2>12 周完成从需求到试运营</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <h4>M1 · 需求冻结</h4>
+            <p>PRD、技术方案、资源评审</p>
+          </div>
+          <div class="timeline-item">
+            <h4>M2 · 核心开发</h4>
+            <p>行情接入、评估引擎、API</p>
+          </div>
+          <div class="timeline-item">
+            <h4>M3 · 可视化与告警</h4>
+            <p>Web 面板、订阅系统、SLO 仪表盘</p>
+          </div>
+          <div class="timeline-item">
+            <h4>M4 · 性能与安全</h4>
+            <p>压测、容灾演练、安全评估</p>
+          </div>
+          <div class="timeline-item">
+            <h4>M5 · 试运营</h4>
+            <p>试点账户上线、问题收敛</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="section-header">
+          <p class="eyebrow">接入与支持</p>
+          <h2>兼容 REST / WebSocket，开放 SDK</h2>
+          <p>提供 Python / Node SDK，支持自托管与云原生部署，Prometheus + Grafana 监控即插即用。</p>
+        </div>
+        <div class="cta-card">
+          <div>
+            <h3>预约技术对接</h3>
+            <p>留下邮箱或 Webhook，我们将在 24 小时内完成环境评估与数据源授权确认。</p>
+          </div>
+          <a class="btn primary" href="mailto:contact@deepseamirror.io">联系团队</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2025 Deep Sea Mirror · Realtime Stock Intelligence</p>
+      <a href="prd.md">下载 PRD</a>
+    </footer>
+    <script src="app.js" defer></script>
+  </body>
+</html>
+
